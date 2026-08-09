@@ -1,0 +1,1746 @@
+{
+  "scenes": [
+    {
+      "scene_id": "shanghai_urban_water_s2_202406__S2B_MSIL2A_20240603T022529_R046_T51RUQ_20240603T062305",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20240603T022529_R046_T51RUQ_20240603T062305",
+      "date": "2024-06-03T02:25:29.024000Z",
+      "aoi": {
+        "event_id": "shanghai_urban_water_s2_202406",
+        "domain": "water",
+        "task_theme": "urban open-water extraction under built-up background",
+        "bbox": [
+          121.4,
+          31.1,
+          121.5,
+          31.2
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/shanghai_urban_water_s2_202406/shanghai_urban_water_s2_202406__S2B_MSIL2A_20240603T022529_R046_T51RUQ_20240603T062305/green.tif",
+        "red": "benchmark/raster_assets/source_chips/shanghai_urban_water_s2_202406/shanghai_urban_water_s2_202406__S2B_MSIL2A_20240603T022529_R046_T51RUQ_20240603T062305/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/shanghai_urban_water_s2_202406/shanghai_urban_water_s2_202406__S2B_MSIL2A_20240603T022529_R046_T51RUQ_20240603T062305/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/shanghai_urban_water_s2_202406/shanghai_urban_water_s2_202406__S2B_MSIL2A_20240603T022529_R046_T51RUQ_20240603T062305/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/shanghai_urban_water_s2_202406/shanghai_urban_water_s2_202406__S2B_MSIL2A_20240603T022529_R046_T51RUQ_20240603T062305/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "poyang_lake_water_s2_202407__S2A_MSIL2A_20240704T024531_R132_T50RMT_20240705T213719",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240704T024531_R132_T50RMT_20240705T213719",
+      "date": "2024-07-04T02:45:31.024000Z",
+      "aoi": {
+        "event_id": "poyang_lake_water_s2_202407",
+        "domain": "water",
+        "task_theme": "large lake water mapping",
+        "bbox": [
+          116.2,
+          29.05,
+          116.28,
+          29.13
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/poyang_lake_water_s2_202407/poyang_lake_water_s2_202407__S2A_MSIL2A_20240704T024531_R132_T50RMT_20240705T213719/green.tif",
+        "red": "benchmark/raster_assets/source_chips/poyang_lake_water_s2_202407/poyang_lake_water_s2_202407__S2A_MSIL2A_20240704T024531_R132_T50RMT_20240705T213719/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/poyang_lake_water_s2_202407/poyang_lake_water_s2_202407__S2A_MSIL2A_20240704T024531_R132_T50RMT_20240705T213719/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/poyang_lake_water_s2_202407/poyang_lake_water_s2_202407__S2A_MSIL2A_20240704T024531_R132_T50RMT_20240705T213719/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/poyang_lake_water_s2_202407/poyang_lake_water_s2_202407__S2A_MSIL2A_20240704T024531_R132_T50RMT_20240705T213719/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "poyang_lake_water_s2_202407__S2A_MSIL2A_20240707T025531_R032_T50RMT_20240707T080726",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240707T025531_R032_T50RMT_20240707T080726",
+      "date": "2024-07-07T02:55:31.024000Z",
+      "aoi": {
+        "event_id": "poyang_lake_water_s2_202407",
+        "domain": "water",
+        "task_theme": "large lake water mapping",
+        "bbox": [
+          116.2,
+          29.05,
+          116.28,
+          29.13
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/poyang_lake_water_s2_202407/poyang_lake_water_s2_202407__S2A_MSIL2A_20240707T025531_R032_T50RMT_20240707T080726/green.tif",
+        "red": "benchmark/raster_assets/source_chips/poyang_lake_water_s2_202407/poyang_lake_water_s2_202407__S2A_MSIL2A_20240707T025531_R032_T50RMT_20240707T080726/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/poyang_lake_water_s2_202407/poyang_lake_water_s2_202407__S2A_MSIL2A_20240707T025531_R032_T50RMT_20240707T080726/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/poyang_lake_water_s2_202407/poyang_lake_water_s2_202407__S2A_MSIL2A_20240707T025531_R032_T50RMT_20240707T080726/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/poyang_lake_water_s2_202407/poyang_lake_water_s2_202407__S2A_MSIL2A_20240707T025531_R032_T50RMT_20240707T080726/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "lake_mead_water_landsat_202407__LC09_L2SP_039035_20240708_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC09_L2SP_039035_20240708_02_T1",
+      "date": "2024-07-08T18:14:55.560923Z",
+      "aoi": {
+        "event_id": "lake_mead_water_landsat_202407",
+        "domain": "water",
+        "task_theme": "reservoir water mapping with Landsat",
+        "bbox": [
+          -114.9,
+          36.05,
+          -114.82,
+          36.13
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC09_L2SP_039035_20240708_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC09_L2SP_039035_20240708_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC09_L2SP_039035_20240708_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC09_L2SP_039035_20240708_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC09_L2SP_039035_20240708_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "lake_mead_water_landsat_202407__LC08_L2SP_039035_20240716_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_039035_20240716_02_T1",
+      "date": "2024-07-16T18:15:05.383646Z",
+      "aoi": {
+        "event_id": "lake_mead_water_landsat_202407",
+        "domain": "water",
+        "task_theme": "reservoir water mapping with Landsat",
+        "bbox": [
+          -114.9,
+          36.05,
+          -114.82,
+          36.13
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC08_L2SP_039035_20240716_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC08_L2SP_039035_20240716_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC08_L2SP_039035_20240716_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC08_L2SP_039035_20240716_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC08_L2SP_039035_20240716_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "lake_mead_water_landsat_202407__LC09_L2SP_039035_20240724_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC09_L2SP_039035_20240724_02_T1",
+      "date": "2024-07-24T18:14:59.680312Z",
+      "aoi": {
+        "event_id": "lake_mead_water_landsat_202407",
+        "domain": "water",
+        "task_theme": "reservoir water mapping with Landsat",
+        "bbox": [
+          -114.9,
+          36.05,
+          -114.82,
+          36.13
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC09_L2SP_039035_20240724_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC09_L2SP_039035_20240724_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC09_L2SP_039035_20240724_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC09_L2SP_039035_20240724_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/lake_mead_water_landsat_202407/lake_mead_water_landsat_202407__LC09_L2SP_039035_20240724_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "iowa_cropland_vegetation_s2_202407__S2B_MSIL2A_20240717T170849_R112_T15TVG_20240717T232641",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20240717T170849_R112_T15TVG_20240717T232641",
+      "date": "2024-07-17T17:08:49.024000Z",
+      "aoi": {
+        "event_id": "iowa_cropland_vegetation_s2_202407",
+        "domain": "vegetation",
+        "task_theme": "cropland vegetation vigor",
+        "bbox": [
+          -93.65,
+          42.0,
+          -93.58,
+          42.07
+        ]
+      },
+      "band_paths": {
+        "blue": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2B_MSIL2A_20240717T170849_R112_T15TVG_20240717T232641/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2B_MSIL2A_20240717T170849_R112_T15TVG_20240717T232641/green.tif",
+        "red": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2B_MSIL2A_20240717T170849_R112_T15TVG_20240717T232641/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2B_MSIL2A_20240717T170849_R112_T15TVG_20240717T232641/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2B_MSIL2A_20240717T170849_R112_T15TVG_20240717T232641/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240712T170941_R112_T15TVG_20240713T031418",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240712T170941_R112_T15TVG_20240713T031418",
+      "date": "2024-07-12T17:09:41.024000Z",
+      "aoi": {
+        "event_id": "iowa_cropland_vegetation_s2_202407",
+        "domain": "vegetation",
+        "task_theme": "cropland vegetation vigor",
+        "bbox": [
+          -93.65,
+          42.0,
+          -93.58,
+          42.07
+        ]
+      },
+      "band_paths": {
+        "blue": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240712T170941_R112_T15TVG_20240713T031418/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240712T170941_R112_T15TVG_20240713T031418/green.tif",
+        "red": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240712T170941_R112_T15TVG_20240713T031418/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240712T170941_R112_T15TVG_20240713T031418/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240712T170941_R112_T15TVG_20240713T031418/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240719T165851_R069_T15TVG_20240720T011223",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240719T165851_R069_T15TVG_20240720T011223",
+      "date": "2024-07-19T16:58:51.024000Z",
+      "aoi": {
+        "event_id": "iowa_cropland_vegetation_s2_202407",
+        "domain": "vegetation",
+        "task_theme": "cropland vegetation vigor",
+        "bbox": [
+          -93.65,
+          42.0,
+          -93.58,
+          42.07
+        ]
+      },
+      "band_paths": {
+        "blue": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240719T165851_R069_T15TVG_20240720T011223/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240719T165851_R069_T15TVG_20240720T011223/green.tif",
+        "red": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240719T165851_R069_T15TVG_20240720T011223/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240719T165851_R069_T15TVG_20240720T011223/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/iowa_cropland_vegetation_s2_202407/iowa_cropland_vegetation_s2_202407__S2A_MSIL2A_20240719T165851_R069_T15TVG_20240720T011223/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "paris_builtup_urban_s2_202407__S2B_MSIL2A_20240706T105619_R094_T31UDQ_20240706T143832",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20240706T105619_R094_T31UDQ_20240706T143832",
+      "date": "2024-07-06T10:56:19.024000Z",
+      "aoi": {
+        "event_id": "paris_builtup_urban_s2_202407",
+        "domain": "urban",
+        "task_theme": "built-up extraction in dense urban background",
+        "bbox": [
+          2.32,
+          48.84,
+          2.39,
+          48.9
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2B_MSIL2A_20240706T105619_R094_T31UDQ_20240706T143832/green.tif",
+        "red": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2B_MSIL2A_20240706T105619_R094_T31UDQ_20240706T143832/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2B_MSIL2A_20240706T105619_R094_T31UDQ_20240706T143832/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2B_MSIL2A_20240706T105619_R094_T31UDQ_20240706T143832/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2B_MSIL2A_20240706T105619_R094_T31UDQ_20240706T143832/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "paris_builtup_urban_s2_202407__S2A_MSIL2A_20240718T105031_R051_T31UDQ_20240718T155645",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240718T105031_R051_T31UDQ_20240718T155645",
+      "date": "2024-07-18T10:50:31.024000Z",
+      "aoi": {
+        "event_id": "paris_builtup_urban_s2_202407",
+        "domain": "urban",
+        "task_theme": "built-up extraction in dense urban background",
+        "bbox": [
+          2.32,
+          48.84,
+          2.39,
+          48.9
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2A_MSIL2A_20240718T105031_R051_T31UDQ_20240718T155645/green.tif",
+        "red": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2A_MSIL2A_20240718T105031_R051_T31UDQ_20240718T155645/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2A_MSIL2A_20240718T105031_R051_T31UDQ_20240718T155645/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2A_MSIL2A_20240718T105031_R051_T31UDQ_20240718T155645/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2A_MSIL2A_20240718T105031_R051_T31UDQ_20240718T155645/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "paris_builtup_urban_s2_202407__S2B_MSIL2A_20240713T104619_R051_T31UDQ_20240713T145138",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20240713T104619_R051_T31UDQ_20240713T145138",
+      "date": "2024-07-13T10:46:19.024000Z",
+      "aoi": {
+        "event_id": "paris_builtup_urban_s2_202407",
+        "domain": "urban",
+        "task_theme": "built-up extraction in dense urban background",
+        "bbox": [
+          2.32,
+          48.84,
+          2.39,
+          48.9
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2B_MSIL2A_20240713T104619_R051_T31UDQ_20240713T145138/green.tif",
+        "red": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2B_MSIL2A_20240713T104619_R051_T31UDQ_20240713T145138/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2B_MSIL2A_20240713T104619_R051_T31UDQ_20240713T145138/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2B_MSIL2A_20240713T104619_R051_T31UDQ_20240713T145138/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/paris_builtup_urban_s2_202407/paris_builtup_urban_s2_202407__S2B_MSIL2A_20240713T104619_R051_T31UDQ_20240713T145138/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "los_angeles_builtup_landsat_202407__LC09_L2SP_041036_20240722_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC09_L2SP_041036_20240722_02_T1",
+      "date": "2024-07-22T18:27:46.404260Z",
+      "aoi": {
+        "event_id": "los_angeles_builtup_landsat_202407",
+        "domain": "urban",
+        "task_theme": "built-up extraction with Landsat",
+        "bbox": [
+          -118.3,
+          34.02,
+          -118.23,
+          34.09
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC09_L2SP_041036_20240722_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC09_L2SP_041036_20240722_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC09_L2SP_041036_20240722_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC09_L2SP_041036_20240722_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC09_L2SP_041036_20240722_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240730_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_041036_20240730_02_T1",
+      "date": "2024-07-30T18:27:57.112143Z",
+      "aoi": {
+        "event_id": "los_angeles_builtup_landsat_202407",
+        "domain": "urban",
+        "task_theme": "built-up extraction with Landsat",
+        "bbox": [
+          -118.3,
+          34.02,
+          -118.23,
+          34.09
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240730_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240730_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240730_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240730_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240730_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240714_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_041036_20240714_02_T1",
+      "date": "2024-07-14T18:27:48.154748Z",
+      "aoi": {
+        "event_id": "los_angeles_builtup_landsat_202407",
+        "domain": "urban",
+        "task_theme": "built-up extraction with Landsat",
+        "bbox": [
+          -118.3,
+          34.02,
+          -118.23,
+          34.09
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240714_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240714_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240714_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240714_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/los_angeles_builtup_landsat_202407/los_angeles_builtup_landsat_202407__LC08_L2SP_041036_20240714_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dixie_fire_burn_s2_202109__S2B_MSIL2A_20210921T184959_R113_T10TFK_20210922T121437",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20210921T184959_R113_T10TFK_20210922T121437",
+      "date": "2021-09-21T18:49:59.024000Z",
+      "aoi": {
+        "event_id": "dixie_fire_burn_s2_202109",
+        "domain": "burn",
+        "task_theme": "burned-area spectral contrast after wildfire",
+        "bbox": [
+          -121.42,
+          40.05,
+          -121.34,
+          40.13
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2B_MSIL2A_20210921T184959_R113_T10TFK_20210922T121437/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2B_MSIL2A_20210921T184959_R113_T10TFK_20210922T121437/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2B_MSIL2A_20210921T184959_R113_T10TFK_20210922T121437/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2B_MSIL2A_20210921T184959_R113_T10TFK_20210922T121437/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dixie_fire_burn_s2_202109__S2A_MSIL2A_20210916T185021_R113_T10TFK_20210917T101820",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20210916T185021_R113_T10TFK_20210917T101820",
+      "date": "2021-09-16T18:50:21.024000Z",
+      "aoi": {
+        "event_id": "dixie_fire_burn_s2_202109",
+        "domain": "burn",
+        "task_theme": "burned-area spectral contrast after wildfire",
+        "bbox": [
+          -121.42,
+          40.05,
+          -121.34,
+          40.13
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2A_MSIL2A_20210916T185021_R113_T10TFK_20210917T101820/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2A_MSIL2A_20210916T185021_R113_T10TFK_20210917T101820/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2A_MSIL2A_20210916T185021_R113_T10TFK_20210917T101820/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2A_MSIL2A_20210916T185021_R113_T10TFK_20210917T101820/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dixie_fire_burn_s2_202109__S2B_MSIL2A_20210911T184929_R113_T10TFK_20210912T072814",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20210911T184929_R113_T10TFK_20210912T072814",
+      "date": "2021-09-11T18:49:29.024000Z",
+      "aoi": {
+        "event_id": "dixie_fire_burn_s2_202109",
+        "domain": "burn",
+        "task_theme": "burned-area spectral contrast after wildfire",
+        "bbox": [
+          -121.42,
+          40.05,
+          -121.34,
+          40.13
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2B_MSIL2A_20210911T184929_R113_T10TFK_20210912T072814/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2B_MSIL2A_20210911T184929_R113_T10TFK_20210912T072814/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2B_MSIL2A_20210911T184929_R113_T10TFK_20210912T072814/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dixie_fire_burn_s2_202109/dixie_fire_burn_s2_202109__S2B_MSIL2A_20210911T184929_R113_T10TFK_20210912T072814/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dixie_fire_burn_landsat_202109__LE07_L2SP_044032_20210921_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LE07_L2SP_044032_20210921_02_T1",
+      "date": "2021-09-21T17:42:09.367547Z",
+      "aoi": {
+        "event_id": "dixie_fire_burn_landsat_202109",
+        "domain": "burn",
+        "task_theme": "burned-area spectral contrast with Landsat",
+        "bbox": [
+          -121.42,
+          40.05,
+          -121.34,
+          40.13
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LE07_L2SP_044032_20210921_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LE07_L2SP_044032_20210921_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LE07_L2SP_044032_20210921_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LE07_L2SP_044032_20210921_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dixie_fire_burn_landsat_202109__LC08_L2SP_044032_20210929_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_044032_20210929_02_T1",
+      "date": "2021-09-29T18:45:37.906583Z",
+      "aoi": {
+        "event_id": "dixie_fire_burn_landsat_202109",
+        "domain": "burn",
+        "task_theme": "burned-area spectral contrast with Landsat",
+        "bbox": [
+          -121.42,
+          40.05,
+          -121.34,
+          40.13
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LC08_L2SP_044032_20210929_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LC08_L2SP_044032_20210929_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LC08_L2SP_044032_20210929_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LC08_L2SP_044032_20210929_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dixie_fire_burn_landsat_202109__LC08_L2SP_044032_20210913_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_044032_20210913_02_T1",
+      "date": "2021-09-13T18:45:33.772805Z",
+      "aoi": {
+        "event_id": "dixie_fire_burn_landsat_202109",
+        "domain": "burn",
+        "task_theme": "burned-area spectral contrast with Landsat",
+        "bbox": [
+          -121.42,
+          40.05,
+          -121.34,
+          40.13
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LC08_L2SP_044032_20210913_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LC08_L2SP_044032_20210913_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LC08_L2SP_044032_20210913_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dixie_fire_burn_landsat_202109/dixie_fire_burn_landsat_202109__LC08_L2SP_044032_20210913_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TMS_20240213T171305",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240213T103141_R108_T32TMS_20240213T171305",
+      "date": "2024-02-13T10:31:41.024000Z",
+      "aoi": {
+        "event_id": "swiss_alps_snow_s2_202402",
+        "domain": "snow",
+        "task_theme": "snow cover mapping in alpine terrain",
+        "bbox": [
+          7.75,
+          46.84,
+          7.83,
+          46.92
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TMS_20240213T171305/green.tif",
+        "red": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TMS_20240213T171305/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TMS_20240213T171305/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TMS_20240213T171305/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TLS_20240213T171253",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240213T103141_R108_T32TLS_20240213T171253",
+      "date": "2024-02-13T10:31:41.024000Z",
+      "aoi": {
+        "event_id": "swiss_alps_snow_s2_202402",
+        "domain": "snow",
+        "task_theme": "snow cover mapping in alpine terrain",
+        "bbox": [
+          7.75,
+          46.84,
+          7.83,
+          46.92
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TLS_20240213T171253/green.tif",
+        "red": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TLS_20240213T171253/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TLS_20240213T171253/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TLS_20240213T171253/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TLT_20240213T171256",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240213T103141_R108_T32TLT_20240213T171256",
+      "date": "2024-02-13T10:31:41.024000Z",
+      "aoi": {
+        "event_id": "swiss_alps_snow_s2_202402",
+        "domain": "snow",
+        "task_theme": "snow cover mapping in alpine terrain",
+        "bbox": [
+          7.75,
+          46.84,
+          7.83,
+          46.92
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TLT_20240213T171256/green.tif",
+        "red": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TLT_20240213T171256/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TLT_20240213T171256/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/swiss_alps_snow_s2_202402/swiss_alps_snow_s2_202402__S2A_MSIL2A_20240213T103141_R108_T32TLT_20240213T171256/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "swiss_alps_snow_landsat_202402__LC09_L2SP_195028_20240307_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC09_L2SP_195028_20240307_02_T1",
+      "date": "2024-03-07T10:17:05.640529Z",
+      "aoi": {
+        "event_id": "swiss_alps_snow_landsat_202402",
+        "domain": "snow",
+        "task_theme": "snow cover mapping with Landsat",
+        "bbox": [
+          7.75,
+          46.84,
+          7.83,
+          46.92
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/swiss_alps_snow_landsat_202402/swiss_alps_snow_landsat_202402__LC09_L2SP_195028_20240307_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/swiss_alps_snow_landsat_202402/swiss_alps_snow_landsat_202402__LC09_L2SP_195028_20240307_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/swiss_alps_snow_landsat_202402/swiss_alps_snow_landsat_202402__LC09_L2SP_195028_20240307_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/swiss_alps_snow_landsat_202402/swiss_alps_snow_landsat_202402__LC09_L2SP_195028_20240307_02_T1/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "swiss_alps_snow_landsat_202402__LC09_L2SP_195028_20240204_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC09_L2SP_195028_20240204_02_T1",
+      "date": "2024-02-04T10:17:13.183009Z",
+      "aoi": {
+        "event_id": "swiss_alps_snow_landsat_202402",
+        "domain": "snow",
+        "task_theme": "snow cover mapping with Landsat",
+        "bbox": [
+          7.75,
+          46.84,
+          7.83,
+          46.92
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/swiss_alps_snow_landsat_202402/swiss_alps_snow_landsat_202402__LC09_L2SP_195028_20240204_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/swiss_alps_snow_landsat_202402/swiss_alps_snow_landsat_202402__LC09_L2SP_195028_20240204_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/swiss_alps_snow_landsat_202402/swiss_alps_snow_landsat_202402__LC09_L2SP_195028_20240204_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/swiss_alps_snow_landsat_202402/swiss_alps_snow_landsat_202402__LC09_L2SP_195028_20240204_02_T1/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "bangladesh_flood_radar_s1_202408__S1A_IW_GRDH_1SDV_20240823T235605_20240823T235630_055347_06BFD3_rtc",
+      "sensor": "sentinel-1-rtc",
+      "collection": "sentinel-1-rtc",
+      "stac_item_id": "S1A_IW_GRDH_1SDV_20240823T235605_20240823T235630_055347_06BFD3_rtc",
+      "date": "2024-08-23T23:56:18.322297Z",
+      "aoi": {
+        "event_id": "bangladesh_flood_radar_s1_202408",
+        "domain": "radar",
+        "task_theme": "radar flood/wetness mapping with VV/VH",
+        "bbox": [
+          90.3,
+          23.7,
+          90.38,
+          23.78
+        ]
+      },
+      "band_paths": {
+        "vv": "benchmark/raster_assets/source_chips/bangladesh_flood_radar_s1_202408/bangladesh_flood_radar_s1_202408__S1A_IW_GRDH_1SDV_20240823T235605_20240823T235630_055347_06BFD3_rtc/vv.tif",
+        "vh": "benchmark/raster_assets/source_chips/bangladesh_flood_radar_s1_202408/bangladesh_flood_radar_s1_202408__S1A_IW_GRDH_1SDV_20240823T235605_20240823T235630_055347_06BFD3_rtc/vh.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "bangladesh_flood_radar_s1_202408__S1A_IW_GRDH_1SDV_20240821T120442_20240821T120507_055311_06BE75_rtc",
+      "sensor": "sentinel-1-rtc",
+      "collection": "sentinel-1-rtc",
+      "stac_item_id": "S1A_IW_GRDH_1SDV_20240821T120442_20240821T120507_055311_06BE75_rtc",
+      "date": "2024-08-21T12:04:54.723424Z",
+      "aoi": {
+        "event_id": "bangladesh_flood_radar_s1_202408",
+        "domain": "radar",
+        "task_theme": "radar flood/wetness mapping with VV/VH",
+        "bbox": [
+          90.3,
+          23.7,
+          90.38,
+          23.78
+        ]
+      },
+      "band_paths": {
+        "vv": "benchmark/raster_assets/source_chips/bangladesh_flood_radar_s1_202408/bangladesh_flood_radar_s1_202408__S1A_IW_GRDH_1SDV_20240821T120442_20240821T120507_055311_06BE75_rtc/vv.tif",
+        "vh": "benchmark/raster_assets/source_chips/bangladesh_flood_radar_s1_202408/bangladesh_flood_radar_s1_202408__S1A_IW_GRDH_1SDV_20240821T120442_20240821T120507_055311_06BE75_rtc/vh.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "bangladesh_flood_radar_s1_202408__S1A_IW_GRDH_1SDV_20240811T235605_20240811T235630_055172_06B958_rtc",
+      "sensor": "sentinel-1-rtc",
+      "collection": "sentinel-1-rtc",
+      "stac_item_id": "S1A_IW_GRDH_1SDV_20240811T235605_20240811T235630_055172_06B958_rtc",
+      "date": "2024-08-11T23:56:18.214525Z",
+      "aoi": {
+        "event_id": "bangladesh_flood_radar_s1_202408",
+        "domain": "radar",
+        "task_theme": "radar flood/wetness mapping with VV/VH",
+        "bbox": [
+          90.3,
+          23.7,
+          90.38,
+          23.78
+        ]
+      },
+      "band_paths": {
+        "vv": "benchmark/raster_assets/source_chips/bangladesh_flood_radar_s1_202408/bangladesh_flood_radar_s1_202408__S1A_IW_GRDH_1SDV_20240811T235605_20240811T235630_055172_06B958_rtc/vv.tif",
+        "vh": "benchmark/raster_assets/source_chips/bangladesh_flood_radar_s1_202408/bangladesh_flood_radar_s1_202408__S1A_IW_GRDH_1SDV_20240811T235605_20240811T235630_055172_06B958_rtc/vh.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024209.h11v04.061.2024222043707",
+      "sensor": "modis-09A1-061",
+      "collection": "modis-09A1-061",
+      "stac_item_id": "MYD09A1.A2024209.h11v04.061.2024222043707",
+      "date": null,
+      "aoi": {
+        "event_id": "iowa_modis_reflectance_vegetation_202407",
+        "domain": "vegetation",
+        "task_theme": "coarse-resolution MODIS vegetation comparison",
+        "bbox": [
+          -93.8,
+          41.9,
+          -93.3,
+          42.4
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024209.h11v04.061.2024222043707/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024209.h11v04.061.2024222043707/nir.tif",
+        "blue": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024209.h11v04.061.2024222043707/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024209.h11v04.061.2024222043707/green.tif",
+        "swir1": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024209.h11v04.061.2024222043707/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024209.h11v04.061.2024222043707/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "iowa_modis_reflectance_vegetation_202407__MOD09A1.A2024209.h11v04.061.2024222024534",
+      "sensor": "modis-09A1-061",
+      "collection": "modis-09A1-061",
+      "stac_item_id": "MOD09A1.A2024209.h11v04.061.2024222024534",
+      "date": null,
+      "aoi": {
+        "event_id": "iowa_modis_reflectance_vegetation_202407",
+        "domain": "vegetation",
+        "task_theme": "coarse-resolution MODIS vegetation comparison",
+        "bbox": [
+          -93.8,
+          41.9,
+          -93.3,
+          42.4
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MOD09A1.A2024209.h11v04.061.2024222024534/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MOD09A1.A2024209.h11v04.061.2024222024534/nir.tif",
+        "blue": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MOD09A1.A2024209.h11v04.061.2024222024534/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MOD09A1.A2024209.h11v04.061.2024222024534/green.tif",
+        "swir1": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MOD09A1.A2024209.h11v04.061.2024222024534/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MOD09A1.A2024209.h11v04.061.2024222024534/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024201.h11v04.061.2024211133606",
+      "sensor": "modis-09A1-061",
+      "collection": "modis-09A1-061",
+      "stac_item_id": "MYD09A1.A2024201.h11v04.061.2024211133606",
+      "date": null,
+      "aoi": {
+        "event_id": "iowa_modis_reflectance_vegetation_202407",
+        "domain": "vegetation",
+        "task_theme": "coarse-resolution MODIS vegetation comparison",
+        "bbox": [
+          -93.8,
+          41.9,
+          -93.3,
+          42.4
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024201.h11v04.061.2024211133606/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024201.h11v04.061.2024211133606/nir.tif",
+        "blue": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024201.h11v04.061.2024211133606/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024201.h11v04.061.2024211133606/green.tif",
+        "swir1": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024201.h11v04.061.2024211133606/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/iowa_modis_reflectance_vegetation_202407/iowa_modis_reflectance_vegetation_202407__MYD09A1.A2024201.h11v04.061.2024211133606/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240508T025551_R032_T50TMK_20240508T081002",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240508T025551_R032_T50TMK_20240508T081002",
+      "date": "2024-05-08T02:55:51.024000Z",
+      "aoi": {
+        "event_id": "beijing_builtup_urban_s2_202405",
+        "domain": "urban",
+        "task_theme": "built-up extraction in a dense Asian megacity",
+        "bbox": [
+          116.35,
+          39.88,
+          116.43,
+          39.96
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240508T025551_R032_T50TMK_20240508T081002/green.tif",
+        "red": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240508T025551_R032_T50TMK_20240508T081002/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240508T025551_R032_T50TMK_20240508T081002/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240508T025551_R032_T50TMK_20240508T081002/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240508T025551_R032_T50TMK_20240508T081002/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240511T030551_R075_T50TMK_20240514T171719",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240511T030551_R075_T50TMK_20240514T171719",
+      "date": "2024-05-11T03:05:51.024000Z",
+      "aoi": {
+        "event_id": "beijing_builtup_urban_s2_202405",
+        "domain": "urban",
+        "task_theme": "built-up extraction in a dense Asian megacity",
+        "bbox": [
+          116.35,
+          39.88,
+          116.43,
+          39.96
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240511T030551_R075_T50TMK_20240514T171719/green.tif",
+        "red": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240511T030551_R075_T50TMK_20240514T171719/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240511T030551_R075_T50TMK_20240514T171719/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240511T030551_R075_T50TMK_20240514T171719/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2A_MSIL2A_20240511T030551_R075_T50TMK_20240514T171719/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "beijing_builtup_urban_s2_202405__S2B_MSIL2A_20240513T025529_R032_T50TMK_20240513T061952",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20240513T025529_R032_T50TMK_20240513T061952",
+      "date": "2024-05-13T02:55:29.024000Z",
+      "aoi": {
+        "event_id": "beijing_builtup_urban_s2_202405",
+        "domain": "urban",
+        "task_theme": "built-up extraction in a dense Asian megacity",
+        "bbox": [
+          116.35,
+          39.88,
+          116.43,
+          39.96
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2B_MSIL2A_20240513T025529_R032_T50TMK_20240513T061952/green.tif",
+        "red": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2B_MSIL2A_20240513T025529_R032_T50TMK_20240513T061952/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2B_MSIL2A_20240513T025529_R032_T50TMK_20240513T061952/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2B_MSIL2A_20240513T025529_R032_T50TMK_20240513T061952/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/beijing_builtup_urban_s2_202405/beijing_builtup_urban_s2_202405__S2B_MSIL2A_20240513T025529_R032_T50TMK_20240513T061952/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "beijing_builtup_urban_landsat_202405__LC09_L2SP_123032_20240502_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC09_L2SP_123032_20240502_02_T1",
+      "date": "2024-05-02T02:53:07.178015Z",
+      "aoi": {
+        "event_id": "beijing_builtup_urban_landsat_202405",
+        "domain": "urban",
+        "task_theme": "built-up extraction in a dense Asian megacity with Landsat",
+        "bbox": [
+          116.35,
+          39.88,
+          116.43,
+          39.96
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC09_L2SP_123032_20240502_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC09_L2SP_123032_20240502_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC09_L2SP_123032_20240502_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC09_L2SP_123032_20240502_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC09_L2SP_123032_20240502_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240526_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_123032_20240526_02_T1",
+      "date": "2024-05-26T02:52:34.396639Z",
+      "aoi": {
+        "event_id": "beijing_builtup_urban_landsat_202405",
+        "domain": "urban",
+        "task_theme": "built-up extraction in a dense Asian megacity with Landsat",
+        "bbox": [
+          116.35,
+          39.88,
+          116.43,
+          39.96
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240526_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240526_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240526_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240526_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240526_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240611_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_123032_20240611_02_T1",
+      "date": "2024-06-11T02:52:35.823778Z",
+      "aoi": {
+        "event_id": "beijing_builtup_urban_landsat_202405",
+        "domain": "urban",
+        "task_theme": "built-up extraction in a dense Asian megacity with Landsat",
+        "bbox": [
+          116.35,
+          39.88,
+          116.43,
+          39.96
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240611_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240611_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240611_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240611_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/beijing_builtup_urban_landsat_202405/beijing_builtup_urban_landsat_202405__LC08_L2SP_123032_20240611_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "nile_delta_water_s2_202407__S2A_MSIL2A_20240716T082601_R021_T36RUU_20240716T142826",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240716T082601_R021_T36RUU_20240716T142826",
+      "date": "2024-07-16T08:26:01.024000Z",
+      "aoi": {
+        "event_id": "nile_delta_water_s2_202407",
+        "domain": "water",
+        "task_theme": "river and irrigation water extraction in a built-up agricultural delta",
+        "bbox": [
+          31.2,
+          30.2,
+          31.28,
+          30.28
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2A_MSIL2A_20240716T082601_R021_T36RUU_20240716T142826/green.tif",
+        "red": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2A_MSIL2A_20240716T082601_R021_T36RUU_20240716T142826/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2A_MSIL2A_20240716T082601_R021_T36RUU_20240716T142826/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2A_MSIL2A_20240716T082601_R021_T36RUU_20240716T142826/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2A_MSIL2A_20240716T082601_R021_T36RUU_20240716T142826/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "nile_delta_water_s2_202407__S2B_MSIL2A_20240721T082609_R021_T36RUU_20240721T122457",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20240721T082609_R021_T36RUU_20240721T122457",
+      "date": "2024-07-21T08:26:09.024000Z",
+      "aoi": {
+        "event_id": "nile_delta_water_s2_202407",
+        "domain": "water",
+        "task_theme": "river and irrigation water extraction in a built-up agricultural delta",
+        "bbox": [
+          31.2,
+          30.2,
+          31.28,
+          30.28
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2B_MSIL2A_20240721T082609_R021_T36RUU_20240721T122457/green.tif",
+        "red": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2B_MSIL2A_20240721T082609_R021_T36RUU_20240721T122457/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2B_MSIL2A_20240721T082609_R021_T36RUU_20240721T122457/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2B_MSIL2A_20240721T082609_R021_T36RUU_20240721T122457/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2B_MSIL2A_20240721T082609_R021_T36RUU_20240721T122457/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "nile_delta_water_s2_202407__S2B_MSIL2A_20240701T082609_R021_T36RUU_20240701T234832",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20240701T082609_R021_T36RUU_20240701T234832",
+      "date": "2024-07-01T08:26:09.024000Z",
+      "aoi": {
+        "event_id": "nile_delta_water_s2_202407",
+        "domain": "water",
+        "task_theme": "river and irrigation water extraction in a built-up agricultural delta",
+        "bbox": [
+          31.2,
+          30.2,
+          31.28,
+          30.28
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2B_MSIL2A_20240701T082609_R021_T36RUU_20240701T234832/green.tif",
+        "red": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2B_MSIL2A_20240701T082609_R021_T36RUU_20240701T234832/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2B_MSIL2A_20240701T082609_R021_T36RUU_20240701T234832/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2B_MSIL2A_20240701T082609_R021_T36RUU_20240701T234832/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/nile_delta_water_s2_202407/nile_delta_water_s2_202407__S2B_MSIL2A_20240701T082609_R021_T36RUU_20240701T234832/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "nile_delta_water_landsat_202407__LC08_L2SP_177039_20240707_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_177039_20240707_02_T1",
+      "date": "2024-07-07T08:29:24.062236Z",
+      "aoi": {
+        "event_id": "nile_delta_water_landsat_202407",
+        "domain": "water",
+        "task_theme": "river and irrigation water extraction with Landsat",
+        "bbox": [
+          31.2,
+          30.2,
+          31.28,
+          30.28
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_177039_20240707_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_177039_20240707_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_177039_20240707_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_177039_20240707_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_177039_20240707_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "nile_delta_water_landsat_202407__LC08_L2SP_176039_20240817_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_176039_20240817_02_T1",
+      "date": "2024-08-17T08:23:34.334268Z",
+      "aoi": {
+        "event_id": "nile_delta_water_landsat_202407",
+        "domain": "water",
+        "task_theme": "river and irrigation water extraction with Landsat",
+        "bbox": [
+          31.2,
+          30.2,
+          31.28,
+          30.28
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_176039_20240817_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_176039_20240817_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_176039_20240817_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_176039_20240817_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_176039_20240817_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "nile_delta_water_landsat_202407__LC08_L2SP_177039_20240808_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_177039_20240808_02_T1",
+      "date": "2024-08-08T08:29:35.067199Z",
+      "aoi": {
+        "event_id": "nile_delta_water_landsat_202407",
+        "domain": "water",
+        "task_theme": "river and irrigation water extraction with Landsat",
+        "bbox": [
+          31.2,
+          30.2,
+          31.28,
+          30.28
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_177039_20240808_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_177039_20240808_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_177039_20240808_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_177039_20240808_02_T1/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/nile_delta_water_landsat_202407/nile_delta_water_landsat_202407__LC08_L2SP_177039_20240808_02_T1/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240807T142711_R053_T20MRB_20240807T220656",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240807T142711_R053_T20MRB_20240807T220656",
+      "date": "2024-08-07T14:27:11.024000Z",
+      "aoi": {
+        "event_id": "amazon_forest_vegetation_s2_202408",
+        "domain": "vegetation",
+        "task_theme": "humid tropical forest vegetation vigor",
+        "bbox": [
+          -60.05,
+          -3.15,
+          -59.97,
+          -3.07
+        ]
+      },
+      "band_paths": {
+        "blue": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240807T142711_R053_T20MRB_20240807T220656/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240807T142711_R053_T20MRB_20240807T220656/green.tif",
+        "red": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240807T142711_R053_T20MRB_20240807T220656/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240807T142711_R053_T20MRB_20240807T220656/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240807T142711_R053_T20MRB_20240807T220656/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "amazon_forest_vegetation_s2_202408__S2B_MSIL2A_20240809T141719_R010_T20MRB_20240809T165027",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20240809T141719_R010_T20MRB_20240809T165027",
+      "date": "2024-08-09T14:17:19.024000Z",
+      "aoi": {
+        "event_id": "amazon_forest_vegetation_s2_202408",
+        "domain": "vegetation",
+        "task_theme": "humid tropical forest vegetation vigor",
+        "bbox": [
+          -60.05,
+          -3.15,
+          -59.97,
+          -3.07
+        ]
+      },
+      "band_paths": {
+        "blue": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2B_MSIL2A_20240809T141719_R010_T20MRB_20240809T165027/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2B_MSIL2A_20240809T141719_R010_T20MRB_20240809T165027/green.tif",
+        "red": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2B_MSIL2A_20240809T141719_R010_T20MRB_20240809T165027/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2B_MSIL2A_20240809T141719_R010_T20MRB_20240809T165027/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2B_MSIL2A_20240809T141719_R010_T20MRB_20240809T165027/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240827T142711_R053_T20MRB_20240827T203251",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240827T142711_R053_T20MRB_20240827T203251",
+      "date": "2024-08-27T14:27:11.024000Z",
+      "aoi": {
+        "event_id": "amazon_forest_vegetation_s2_202408",
+        "domain": "vegetation",
+        "task_theme": "humid tropical forest vegetation vigor",
+        "bbox": [
+          -60.05,
+          -3.15,
+          -59.97,
+          -3.07
+        ]
+      },
+      "band_paths": {
+        "blue": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240827T142711_R053_T20MRB_20240827T203251/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240827T142711_R053_T20MRB_20240827T203251/green.tif",
+        "red": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240827T142711_R053_T20MRB_20240827T203251/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240827T142711_R053_T20MRB_20240827T203251/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_s2_202408/amazon_forest_vegetation_s2_202408__S2A_MSIL2A_20240827T142711_R053_T20MRB_20240827T203251/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "amazon_forest_vegetation_landsat_202408__LC08_L2SP_231062_20240818_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC08_L2SP_231062_20240818_02_T1",
+      "date": "2024-08-18T14:12:40.018950Z",
+      "aoi": {
+        "event_id": "amazon_forest_vegetation_landsat_202408",
+        "domain": "vegetation",
+        "task_theme": "humid tropical forest vegetation vigor with Landsat",
+        "bbox": [
+          -60.05,
+          -3.15,
+          -59.97,
+          -3.07
+        ]
+      },
+      "band_paths": {
+        "blue": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC08_L2SP_231062_20240818_02_T1/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC08_L2SP_231062_20240818_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC08_L2SP_231062_20240818_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC08_L2SP_231062_20240818_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC08_L2SP_231062_20240818_02_T1/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240911_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC09_L2SP_231062_20240911_02_T1",
+      "date": "2024-09-11T14:12:45.142309Z",
+      "aoi": {
+        "event_id": "amazon_forest_vegetation_landsat_202408",
+        "domain": "vegetation",
+        "task_theme": "humid tropical forest vegetation vigor with Landsat",
+        "bbox": [
+          -60.05,
+          -3.15,
+          -59.97,
+          -3.07
+        ]
+      },
+      "band_paths": {
+        "blue": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240911_02_T1/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240911_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240911_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240911_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240911_02_T1/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240810_02_T1",
+      "sensor": "landsat-c2-l2",
+      "collection": "landsat-c2-l2",
+      "stac_item_id": "LC09_L2SP_231062_20240810_02_T1",
+      "date": "2024-08-10T14:12:29.895306Z",
+      "aoi": {
+        "event_id": "amazon_forest_vegetation_landsat_202408",
+        "domain": "vegetation",
+        "task_theme": "humid tropical forest vegetation vigor with Landsat",
+        "bbox": [
+          -60.05,
+          -3.15,
+          -59.97,
+          -3.07
+        ]
+      },
+      "band_paths": {
+        "blue": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240810_02_T1/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240810_02_T1/green.tif",
+        "red": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240810_02_T1/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240810_02_T1/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/amazon_forest_vegetation_landsat_202408/amazon_forest_vegetation_landsat_202408__LC09_L2SP_231062_20240810_02_T1/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCP_20240108T111552",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240108T065251_R020_T40RCP_20240108T111552",
+      "date": "2024-01-08T06:52:51.024000Z",
+      "aoi": {
+        "event_id": "dubai_urban_s2_202401",
+        "domain": "urban",
+        "task_theme": "built-up extraction in arid urban and bare-soil background",
+        "bbox": [
+          55.24,
+          25.17,
+          55.32,
+          25.25
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCP_20240108T111552/green.tif",
+        "red": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCP_20240108T111552/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCP_20240108T111552/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCP_20240108T111552/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCP_20240108T111552/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dubai_urban_s2_202401__S2B_MSIL2A_20240123T065159_R020_T40RCP_20240123T100958",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20240123T065159_R020_T40RCP_20240123T100958",
+      "date": "2024-01-23T06:51:59.024000Z",
+      "aoi": {
+        "event_id": "dubai_urban_s2_202401",
+        "domain": "urban",
+        "task_theme": "built-up extraction in arid urban and bare-soil background",
+        "bbox": [
+          55.24,
+          25.17,
+          55.32,
+          25.25
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2B_MSIL2A_20240123T065159_R020_T40RCP_20240123T100958/green.tif",
+        "red": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2B_MSIL2A_20240123T065159_R020_T40RCP_20240123T100958/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2B_MSIL2A_20240123T065159_R020_T40RCP_20240123T100958/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2B_MSIL2A_20240123T065159_R020_T40RCP_20240123T100958/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2B_MSIL2A_20240123T065159_R020_T40RCP_20240123T100958/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCN_20240108T114322",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240108T065251_R020_T40RCN_20240108T114322",
+      "date": "2024-01-08T06:52:51.024000Z",
+      "aoi": {
+        "event_id": "dubai_urban_s2_202401",
+        "domain": "urban",
+        "task_theme": "built-up extraction in arid urban and bare-soil background",
+        "bbox": [
+          55.24,
+          25.17,
+          55.32,
+          25.25
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCN_20240108T114322/green.tif",
+        "red": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCN_20240108T114322/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCN_20240108T114322/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCN_20240108T114322/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dubai_urban_s2_202401/dubai_urban_s2_202401__S2A_MSIL2A_20240108T065251_R020_T40RCN_20240108T114322/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "portugal_burn_s2_202208__S2B_MSIL2A_20220812T112119_R037_T29TNE_20220812T235516",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20220812T112119_R037_T29TNE_20220812T235516",
+      "date": "2022-08-12T11:21:19.025000Z",
+      "aoi": {
+        "event_id": "portugal_burn_s2_202208",
+        "domain": "burn",
+        "task_theme": "Mediterranean burned-area contrast after summer wildfire",
+        "bbox": [
+          -8.25,
+          40.2,
+          -8.17,
+          40.28
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220812T112119_R037_T29TNE_20220812T235516/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220812T112119_R037_T29TNE_20220812T235516/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220812T112119_R037_T29TNE_20220812T235516/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220812T112119_R037_T29TNE_20220812T235516/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "portugal_burn_s2_202208__S2B_MSIL2A_20220812T112119_R037_T29TNE_20240715T060601",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20220812T112119_R037_T29TNE_20240715T060601",
+      "date": "2022-08-12T11:21:19.025000Z",
+      "aoi": {
+        "event_id": "portugal_burn_s2_202208",
+        "domain": "burn",
+        "task_theme": "Mediterranean burned-area contrast after summer wildfire",
+        "bbox": [
+          -8.25,
+          40.2,
+          -8.17,
+          40.28
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220812T112119_R037_T29TNE_20240715T060601/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220812T112119_R037_T29TNE_20240715T060601/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220812T112119_R037_T29TNE_20240715T060601/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220812T112119_R037_T29TNE_20240715T060601/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "portugal_burn_s2_202208__S2B_MSIL2A_20220822T112119_R037_T29TNE_20240704T103116",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20220822T112119_R037_T29TNE_20240704T103116",
+      "date": "2022-08-22T11:21:19.024000Z",
+      "aoi": {
+        "event_id": "portugal_burn_s2_202208",
+        "domain": "burn",
+        "task_theme": "Mediterranean burned-area contrast after summer wildfire",
+        "bbox": [
+          -8.25,
+          40.2,
+          -8.17,
+          40.28
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220822T112119_R037_T29TNE_20240704T103116/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220822T112119_R037_T29TNE_20240704T103116/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220822T112119_R037_T29TNE_20240704T103116/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/portugal_burn_s2_202208/portugal_burn_s2_202208__S2B_MSIL2A_20220822T112119_R037_T29TNE_20240704T103116/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "sierra_nevada_snow_s2_202403__S2A_MSIL2A_20240321T184041_R070_T11SKB_20240322T011943",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240321T184041_R070_T11SKB_20240322T011943",
+      "date": "2024-03-21T18:40:41.024000Z",
+      "aoi": {
+        "event_id": "sierra_nevada_snow_s2_202403",
+        "domain": "snow",
+        "task_theme": "snow cover mapping in mountainous terrain",
+        "bbox": [
+          -119.65,
+          37.7,
+          -119.57,
+          37.78
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2A_MSIL2A_20240321T184041_R070_T11SKB_20240322T011943/green.tif",
+        "red": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2A_MSIL2A_20240321T184041_R070_T11SKB_20240322T011943/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2A_MSIL2A_20240321T184041_R070_T11SKB_20240322T011943/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2A_MSIL2A_20240321T184041_R070_T11SKB_20240322T011943/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "sierra_nevada_snow_s2_202403__S2A_MSIL2A_20240321T184041_R070_T10SGG_20240322T014503",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2A_MSIL2A_20240321T184041_R070_T10SGG_20240322T014503",
+      "date": "2024-03-21T18:40:41.024000Z",
+      "aoi": {
+        "event_id": "sierra_nevada_snow_s2_202403",
+        "domain": "snow",
+        "task_theme": "snow cover mapping in mountainous terrain",
+        "bbox": [
+          -119.65,
+          37.7,
+          -119.57,
+          37.78
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2A_MSIL2A_20240321T184041_R070_T10SGG_20240322T014503/green.tif",
+        "red": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2A_MSIL2A_20240321T184041_R070_T10SGG_20240322T014503/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2A_MSIL2A_20240321T184041_R070_T10SGG_20240322T014503/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2A_MSIL2A_20240321T184041_R070_T10SGG_20240322T014503/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "sierra_nevada_snow_s2_202403__S2B_MSIL2A_20240316T184019_R070_T10SGG_20240317T011733",
+      "sensor": "sentinel-2-l2a",
+      "collection": "sentinel-2-l2a",
+      "stac_item_id": "S2B_MSIL2A_20240316T184019_R070_T10SGG_20240317T011733",
+      "date": "2024-03-16T18:40:19.024000Z",
+      "aoi": {
+        "event_id": "sierra_nevada_snow_s2_202403",
+        "domain": "snow",
+        "task_theme": "snow cover mapping in mountainous terrain",
+        "bbox": [
+          -119.65,
+          37.7,
+          -119.57,
+          37.78
+        ]
+      },
+      "band_paths": {
+        "green": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2B_MSIL2A_20240316T184019_R070_T10SGG_20240317T011733/green.tif",
+        "red": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2B_MSIL2A_20240316T184019_R070_T10SGG_20240317T011733/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2B_MSIL2A_20240316T184019_R070_T10SGG_20240317T011733/nir.tif",
+        "swir1": "benchmark/raster_assets/source_chips/sierra_nevada_snow_s2_202403/sierra_nevada_snow_s2_202403__S2B_MSIL2A_20240316T184019_R070_T10SGG_20240317T011733/swir1.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "pakistan_flood_radar_s1_202209__S1A_IW_GRDH_1SDV_20220927T132800_20220927T132825_045191_0566B6_rtc",
+      "sensor": "sentinel-1-rtc",
+      "collection": "sentinel-1-rtc",
+      "stac_item_id": "S1A_IW_GRDH_1SDV_20220927T132800_20220927T132825_045191_0566B6_rtc",
+      "date": "2022-09-27T13:28:12.832398Z",
+      "aoi": {
+        "event_id": "pakistan_flood_radar_s1_202209",
+        "domain": "radar",
+        "task_theme": "radar flood/wetness mapping over an alluvial plain",
+        "bbox": [
+          68.8,
+          27.5,
+          68.88,
+          27.58
+        ]
+      },
+      "band_paths": {
+        "vv": "benchmark/raster_assets/source_chips/pakistan_flood_radar_s1_202209/pakistan_flood_radar_s1_202209__S1A_IW_GRDH_1SDV_20220927T132800_20220927T132825_045191_0566B6_rtc/vv.tif",
+        "vh": "benchmark/raster_assets/source_chips/pakistan_flood_radar_s1_202209/pakistan_flood_radar_s1_202209__S1A_IW_GRDH_1SDV_20220927T132800_20220927T132825_045191_0566B6_rtc/vh.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "pakistan_flood_radar_s1_202209__S1A_IW_GRDH_1SDV_20220923T012551_20220923T012616_045125_056484_rtc",
+      "sensor": "sentinel-1-rtc",
+      "collection": "sentinel-1-rtc",
+      "stac_item_id": "S1A_IW_GRDH_1SDV_20220923T012551_20220923T012616_045125_056484_rtc",
+      "date": "2022-09-23T01:26:03.625534Z",
+      "aoi": {
+        "event_id": "pakistan_flood_radar_s1_202209",
+        "domain": "radar",
+        "task_theme": "radar flood/wetness mapping over an alluvial plain",
+        "bbox": [
+          68.8,
+          27.5,
+          68.88,
+          27.58
+        ]
+      },
+      "band_paths": {
+        "vv": "benchmark/raster_assets/source_chips/pakistan_flood_radar_s1_202209/pakistan_flood_radar_s1_202209__S1A_IW_GRDH_1SDV_20220923T012551_20220923T012616_045125_056484_rtc/vv.tif",
+        "vh": "benchmark/raster_assets/source_chips/pakistan_flood_radar_s1_202209/pakistan_flood_radar_s1_202209__S1A_IW_GRDH_1SDV_20220923T012551_20220923T012616_045125_056484_rtc/vh.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "pakistan_flood_radar_s1_202209__S1A_IW_GRDH_1SDV_20220918T011734_20220918T011759_045052_056210_rtc",
+      "sensor": "sentinel-1-rtc",
+      "collection": "sentinel-1-rtc",
+      "stac_item_id": "S1A_IW_GRDH_1SDV_20220918T011734_20220918T011759_045052_056210_rtc",
+      "date": "2022-09-18T01:17:46.963049Z",
+      "aoi": {
+        "event_id": "pakistan_flood_radar_s1_202209",
+        "domain": "radar",
+        "task_theme": "radar flood/wetness mapping over an alluvial plain",
+        "bbox": [
+          68.8,
+          27.5,
+          68.88,
+          27.58
+        ]
+      },
+      "band_paths": {
+        "vv": "benchmark/raster_assets/source_chips/pakistan_flood_radar_s1_202209/pakistan_flood_radar_s1_202209__S1A_IW_GRDH_1SDV_20220918T011734_20220918T011759_045052_056210_rtc/vv.tif",
+        "vh": "benchmark/raster_assets/source_chips/pakistan_flood_radar_s1_202209/pakistan_flood_radar_s1_202209__S1A_IW_GRDH_1SDV_20220918T011734_20220918T011759_045052_056210_rtc/vh.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "poyang_modis_water_202407__MYD09A1.A2024209.h28v06.061.2024222043331",
+      "sensor": "modis-09A1-061",
+      "collection": "modis-09A1-061",
+      "stac_item_id": "MYD09A1.A2024209.h28v06.061.2024222043331",
+      "date": null,
+      "aoi": {
+        "event_id": "poyang_modis_water_202407",
+        "domain": "water",
+        "task_theme": "coarse-resolution MODIS water and wetness comparison",
+        "bbox": [
+          115.9,
+          28.8,
+          116.5,
+          29.4
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024209.h28v06.061.2024222043331/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024209.h28v06.061.2024222043331/nir.tif",
+        "blue": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024209.h28v06.061.2024222043331/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024209.h28v06.061.2024222043331/green.tif",
+        "swir1": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024209.h28v06.061.2024222043331/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024209.h28v06.061.2024222043331/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "poyang_modis_water_202407__MOD09A1.A2024209.h28v06.061.2024222024300",
+      "sensor": "modis-09A1-061",
+      "collection": "modis-09A1-061",
+      "stac_item_id": "MOD09A1.A2024209.h28v06.061.2024222024300",
+      "date": null,
+      "aoi": {
+        "event_id": "poyang_modis_water_202407",
+        "domain": "water",
+        "task_theme": "coarse-resolution MODIS water and wetness comparison",
+        "bbox": [
+          115.9,
+          28.8,
+          116.5,
+          29.4
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MOD09A1.A2024209.h28v06.061.2024222024300/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MOD09A1.A2024209.h28v06.061.2024222024300/nir.tif",
+        "blue": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MOD09A1.A2024209.h28v06.061.2024222024300/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MOD09A1.A2024209.h28v06.061.2024222024300/green.tif",
+        "swir1": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MOD09A1.A2024209.h28v06.061.2024222024300/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MOD09A1.A2024209.h28v06.061.2024222024300/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "poyang_modis_water_202407__MYD09A1.A2024201.h28v06.061.2024211133120",
+      "sensor": "modis-09A1-061",
+      "collection": "modis-09A1-061",
+      "stac_item_id": "MYD09A1.A2024201.h28v06.061.2024211133120",
+      "date": null,
+      "aoi": {
+        "event_id": "poyang_modis_water_202407",
+        "domain": "water",
+        "task_theme": "coarse-resolution MODIS water and wetness comparison",
+        "bbox": [
+          115.9,
+          28.8,
+          116.5,
+          29.4
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024201.h28v06.061.2024211133120/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024201.h28v06.061.2024211133120/nir.tif",
+        "blue": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024201.h28v06.061.2024211133120/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024201.h28v06.061.2024211133120/green.tif",
+        "swir1": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024201.h28v06.061.2024211133120/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/poyang_modis_water_202407/poyang_modis_water_202407__MYD09A1.A2024201.h28v06.061.2024211133120/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dixie_modis_burn_202109__MYD09A1.A2021273.h08v05.061.2021282052342",
+      "sensor": "modis-09A1-061",
+      "collection": "modis-09A1-061",
+      "stac_item_id": "MYD09A1.A2021273.h08v05.061.2021282052342",
+      "date": null,
+      "aoi": {
+        "event_id": "dixie_modis_burn_202109",
+        "domain": "burn",
+        "task_theme": "coarse-resolution MODIS burned-area spectral comparison",
+        "bbox": [
+          -121.7,
+          39.8,
+          -121.1,
+          40.4
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v05.061.2021282052342/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v05.061.2021282052342/nir.tif",
+        "blue": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v05.061.2021282052342/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v05.061.2021282052342/green.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v05.061.2021282052342/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v05.061.2021282052342/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dixie_modis_burn_202109__MYD09A1.A2021273.h08v04.061.2021282052742",
+      "sensor": "modis-09A1-061",
+      "collection": "modis-09A1-061",
+      "stac_item_id": "MYD09A1.A2021273.h08v04.061.2021282052742",
+      "date": null,
+      "aoi": {
+        "event_id": "dixie_modis_burn_202109",
+        "domain": "burn",
+        "task_theme": "coarse-resolution MODIS burned-area spectral comparison",
+        "bbox": [
+          -121.7,
+          39.8,
+          -121.1,
+          40.4
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v04.061.2021282052742/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v04.061.2021282052742/nir.tif",
+        "blue": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v04.061.2021282052742/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v04.061.2021282052742/green.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v04.061.2021282052742/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MYD09A1.A2021273.h08v04.061.2021282052742/swir2.tif"
+      },
+      "label_paths": {}
+    },
+    {
+      "scene_id": "dixie_modis_burn_202109__MOD09A1.A2021273.h08v05.061.2021282050709",
+      "sensor": "modis-09A1-061",
+      "collection": "modis-09A1-061",
+      "stac_item_id": "MOD09A1.A2021273.h08v05.061.2021282050709",
+      "date": null,
+      "aoi": {
+        "event_id": "dixie_modis_burn_202109",
+        "domain": "burn",
+        "task_theme": "coarse-resolution MODIS burned-area spectral comparison",
+        "bbox": [
+          -121.7,
+          39.8,
+          -121.1,
+          40.4
+        ]
+      },
+      "band_paths": {
+        "red": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MOD09A1.A2021273.h08v05.061.2021282050709/red.tif",
+        "nir": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MOD09A1.A2021273.h08v05.061.2021282050709/nir.tif",
+        "blue": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MOD09A1.A2021273.h08v05.061.2021282050709/blue.tif",
+        "green": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MOD09A1.A2021273.h08v05.061.2021282050709/green.tif",
+        "swir1": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MOD09A1.A2021273.h08v05.061.2021282050709/swir1.tif",
+        "swir2": "benchmark/raster_assets/source_chips/dixie_modis_burn_202109/dixie_modis_burn_202109__MOD09A1.A2021273.h08v05.061.2021282050709/swir2.tif"
+      },
+      "label_paths": {}
+    }
+  ]
+}

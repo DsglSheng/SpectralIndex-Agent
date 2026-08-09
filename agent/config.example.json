@@ -1,0 +1,10 @@
+{
+  "models": [
+    {
+      "model_name": "your-model-name",
+      "api_key": "${OPENAI_API_KEY}",
+      "client_args": {"base_url": "https://api.example.com/v1"},
+      "generate_args": {"temperature": 0.0, "max_tokens": 1024, "timeout": 120}
+    }
+  ]
+}

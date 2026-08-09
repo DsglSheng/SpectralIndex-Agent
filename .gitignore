@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+outputs/
+.env
+.env.*
+!*.example
+*.key
+*_secrets.json
+agent/config_*.json
+!agent/config.example.json
+*.tif
+*.tiff
+/benchmark/raster_assets/
+/benchmark/raster_assets.zip
